@@ -1,0 +1,20 @@
+{
+  "name": "art-grid-math",
+  "version": "1.0.0",
+  "description": "Zero-dependency proportion grid, physical unit scaling (cm/in/m/ft), center-crop, and multi-page A4/Letter tiled mural math engine for browser & Node.",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test test.mjs"
+  },
+  "keywords": [
+    "drawing-grid",
+    "proportion-grid",
+    "mural-scaling",
+    "canvas-math",
+    "art-tools",
+    "tiled-printing",
+    "a4-letter"
+  ],
+  "homepage": "https://gridforart.com/",
+  "license": "MIT"
+}
